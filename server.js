@@ -3,11 +3,11 @@ const axios = require("axios");
 const cors = require("cors");
 const WebSocket = require("ws");
 const http = require("http");
-
+require("dotenv").config();
 const app = express();
 app.use(cors());
 
-const API_KEY = "d309cc2d403658023f221b88713ba875"; // 🔥 Put your real key
+const API_KEY = process.env.WEATHER_API_KEY; // 🔥 Put your real key
 
 /* ============================= */
 /* HTTP ROUTE */

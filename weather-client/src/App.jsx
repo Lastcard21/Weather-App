@@ -142,7 +142,7 @@ function App() {
   // WebSocket connection
   useEffect(() => {
     const connectWebSocket = () => {
-      socketRef.current = new WebSocket("ws://localhost:5000");
+      socketRef.current = new WebSocket("wss://weather-app-nemh.onrender.com");
 
       socketRef.current.onopen = () => {
         setStatus("Connected");

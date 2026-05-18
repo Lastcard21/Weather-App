@@ -325,6 +325,8 @@ function App() {
                 <input
                   ref={inputRef}
                   type="text"
+                  id="city-search"
+                  name="city"
                   placeholder="Search city..."
                   value={city}
                   onChange={(e) => setCity(e.target.value)}

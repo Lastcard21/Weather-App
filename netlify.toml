@@ -3,6 +3,12 @@
   command = "npm run build"
   publish = "weather-client/dist"
 
+# This block defines the custom headers Netlify serves with your app
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' wss://weather-app-nemh.onrender.com https://api.openweathermap.org; img-src 'self' data: https://*.requestcatcher.com;"
+
 [[redirects]]
   from = "/*"
   to = "/index.html"

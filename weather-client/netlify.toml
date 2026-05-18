@@ -5,7 +5,7 @@
 [[headers]]
   for = "/*"
   [headers.values]
-    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' wss://weather-app-nemh.onrender.com https://api.openweathermap.org; img-src 'self' data: https://*.requestcatcher.com;"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; connect-src 'self' wss://weather-app-nemh.onrender.com https://api.openweathermap.org; img-src 'self' data: https://*.requestcatcher.com; font-src 'self' https://fonts.gstatic.com;"
 
 [[redirects]]
   from = "/*"

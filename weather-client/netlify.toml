@@ -1,9 +1,7 @@
 [build]
-  base = "weather-client"
   command = "npm run build"
-  publish = "weather-client/dist"
+  publish = "dist"
 
-# This block defines the custom headers Netlify serves with your app
 [[headers]]
   for = "/*"
   [headers.values]
